@@ -13,44 +13,44 @@ The information regarding vTorrent and its associated cryptocurrency — VTR —
 TABLE OF CONTENTS
 _________________________________________________________________________________________________
 
-1     INTRODUCTION 
-       1.1.    Problem 
-       1.2     Solution
-2     DESIGN APPROACH 
-3     FEATURES
-       3.1     Paid Streaming and Downloading (PSD)
-                 3.1.1      BitTorrent 
-                 3.1.2      Blockchain
-                 3.1.3      BOLT Payment Channels
-                 3.1.4      Streaming
-                 3.1.5      Security 
-       3.2     Digital Wallet(s) 
-                 3.2.1      Full Node Wallet 
-                 3.2.2      Thin Wallet
-                 3.2.3      Shared Functionalities
-       3.3     Cryptocurrency Trader 
-       3.4     Browsing and Storage Functionality
-       3.5     Encrypted Chat and Anonymous Social Network
-       3.6     Anonymous Transactions
-       3.7     Decentralized Architecture    
-4     USE CASES
-       4.1      A Tail End Market                                     
-                  4.1.1      The Long Tail Theory
-                  4.1.2      The Tail End 
-                  4.1.3      Limitations of Current Digital Content Providers 
-                  4.1.4      vTorrent’s Solution
-       4.2      A Market for Faster Downloads and Streams
-       4.3      A Free File-Sharing Alternative for Current BitTorrent Users
-       4.4      A Platform for Independent Content Creators
-                  4.4.1      No Service Fee, low costs
-                  4.4.2      Instant and Low Fee Payouts
-                  4.4.3      Low Barriers to Access
-                  4.4.4      Free Price Setting and No Format Requirements
-                  4.4.5      Unique and Global Audience
-                  4.4.6      Unique Fan Interaction
-       4.4      A Platform for Third Party Content Providers
-5     CONCLUSION 
-6     REFERENCES
+* *1     INTRODUCTION* 
+       ** 1.1.    Problem 
+       ** 1.2     Solution
+* *2     DESIGN APPROACH* 
+* *3     FEATURES*
+       ** 3.1     Paid Streaming and Downloading (PSD)
+                 *** 3.1.1      BitTorrent 
+                 *** 3.1.2      Blockchain
+                 *** 3.1.3      BOLT Payment Channels
+                 *** 3.1.4      Streaming
+                 *** 3.1.5      Security 
+       ** 3.2     Digital Wallet(s) 
+                 *** 3.2.1      Full Node Wallet 
+                 *** 3.2.2      Thin Wallet
+                 *** 3.2.3      Shared Functionalities
+      ** 3.3     Cryptocurrency Trader 
+      ** 3.4     Browsing and Storage Functionality
+      ** 3.5     Encrypted Chat and Anonymous Social Network
+      ** 3.6     Anonymous Transactions
+      ** 3.7     Decentralized Architecture    
+* *4     USE CASES*
+      ** 4.1      A Tail End Market                                     
+                  *** 4.1.1      The Long Tail Theory
+                  *** 4.1.2      The Tail End 
+                  *** 4.1.3      Limitations of Current Digital Content Providers 
+                  *** 4.1.4      vTorrent’s Solution
+       ** 4.2      A Market for Faster Downloads and Streams
+       ** 4.3      A Free File-Sharing Alternative for Current BitTorrent Users
+       ** 4.4      A Platform for Independent Content Creators
+                  *** 4.4.1      No Service Fee, low costs
+                  *** 4.4.2      Instant and Low Fee Payouts
+                  *** 4.4.3      Low Barriers to Access
+                  *** 4.4.4      Free Price Setting and No Format Requirements
+                  *** 4.4.5      Unique and Global Audience
+                  *** 4.4.6      Unique Fan Interaction
+       ** 4.4      A Platform for Third Party Content Providers
+* *5     CONCLUSION* 
+* *6     REFERENCES*
 
 
 
@@ -322,6 +322,34 @@ ________________________________________________________________________________
 
 vTorrent leverages the BitTorrent protocol and blockchain technology to create a decentralized BitTorrent client which will enable paid P2P streaming and downloading within a user friendly, anonymous, and secure environment. This removes the limitations of intermediaries and authorities, as well as lowering the barriers to access and usage — setting the stage for a brave new economy of digital commerce in which hundreds of millions of content creators, fans, seeds, and consumers all over the world will be free to participate. 
 
+6 SOURCES
+_________________________________________________________________________________________________
 
+  [1] https://www.moneycrashers.com/netflix-hulu-amazon-comparison/
+  [2] http://www.imdb.com/stats
+  [3] http://www.funktasy.com/spotify-revenue-streams-work/
+  [4] https://www.prsformusic.com/royalties/royalty-payment-dates
+  [5] http://www.bittorrent.org/beps/bep_0003.html
+  [6] http://www.investopedia.com/terms/b/blockchain.asp
+  [7] http://zerocash-project.org/index
+  [8] https://eprint.iacr.org/2016/701.pdf
+  [9] https://bitcoin.org/en/you-need-to-know
+ [10] https://www.theverge.com/2016/11/17/13669832/what-cd-music-torrent-website-shut-down
+ [11] https://www.wired.com/2004/10/tail/
+ [12] http://www.telegraph.co.uk/technology/2016/03/17/apple-music-vs-spotify-how-do-the-two-
+streaming-services-compare/
+ [13] https://www.youtube.com/watch?v=-pZYU8OGO6Q
+ [14] https://techcrunch.com/2013/04/24/netflix-spends-2b-per-year-on-content-primarily-on-
+licensing-movies-and-tv-shows/
+[15] https://www.backblaze.com/blog/hard-drive-cost-per-gigabyte/
+[16] http://drpeering.net/white-papers/Internet-Transit-Pricing-Historical-And-Projected.php
+[17] http://www.bittorrent.com/lang/pt/advertise
+[18] http://www.investopedia.com/articles/personal-finance/121714/hulu-netflix-and-amazon-
+instant-video-comparison.asp
+[19] http://www.slate.com/blogs/business_insider/2015/06/16/apple_royalties_apple_music_will_
+pay_more_than_70_percent_of_monthly_fee.html
+[20] https://torrentfreak.com/bittorrent-users-are-avid-eclectic-content-buyers-survey-finds-
+141121/ 
+[19] https://torrentfreak.com/file-sharers-buy-30-more-music-than-non-p2p-peers-121015/
 
 
