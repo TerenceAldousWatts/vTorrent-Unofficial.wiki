@@ -52,8 +52,6 @@ At a glance, vTorrent will likely resemble your regular BitTorrent client. It is
 
 Paid Streaming and Downloading (PSD) is vTorrent’s primary feature — being central to its most disruptive use cases. It will allow for fast, low fee, and anonymous P2P exchange of digital content with a cryptocurrency called VTR. Underpinning PSD is the BitTorrent protocol, a Zerocash PoS blockchain, and BOLT payment channels. The additional features on the above list will serve ancillary purposes with common threads of user friendliness, privacy, and security. These are fundamental values of vTorrent and fall in line with its vision of mainstream adoption. 
 
-!https://imgur.com/XZiEUMA!
-
 Currently, BitTorrent and crypto applications are spread across a number of different sites and services. This makes for a slow and cumbersome user experience, as well as demanding a certain level of knowledge about the crypto and BitTorrent domains. The result is high barriers to access and usage incompatible with mainstream adoption. By unifying all relevant applications in one solution, vTorrent aims to lower such barriers to enable everyday people to get onboard. vTorrent’s privacy and security features are intended to protect users against privacy breaches, thefts, and censorship by default. This will ensure that everyday people with limited technical knowledge on said subjects will be able to enjoy a safe ride. 
 
 3 FEATURES
@@ -80,6 +78,8 @@ If several individuals are downloading the same complete file from one or more s
 For BitTorrent’s file-sharing efficiency to apply to a payment scheme, micro payments need to be exchanged for every piece of a file being transferred. This way, a paid downloader will be able to download or stream paid pieces of the same content from several seeds simultaneously, as well as reselling those pieces to other individuals at the same time. 
 
 For this to to be practical, payments need to be small, fast, irreversible, and low fee. Such set of features is foreign to any traditional payment system, but uniquely enabled by cryptocurrencies. The underlying technology of a cryptocurrency is called a blockchain. A blockchain is basically an immutable and decentralized database secured by cryptography and maintained by private computers all over the world [6]. This ensures that transactions cannot be tampered with, censored, or reversed. Also, because costly and ineffective intermediaries are out of the picture- transactions are allowed to be fast and cheap. vTorrent runs on a proof-of-stake (PoS) blockchain, which will get forked to the Zerocash protocol to make for fully anonymous transactions [7]. Below is an overview of the blockchain specifications:
+
+!https://user-images.githubusercontent.com/34662634/34178561-f998c13a-e507-11e7-8210-21b1ccc15e51.png!
 
 *3.1.3 BOLT Private Payment Channels*
 
