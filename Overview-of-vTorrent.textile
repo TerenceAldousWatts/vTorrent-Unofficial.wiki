@@ -10,6 +10,50 @@ The information regarding vTorrent and its associated cryptocurrency — VTR —
 
 *Abstract:* In the current digital distribution environment, there are several longstanding issues in need of solutions. Firstly, indicators suggest that there is a significant demand for tail-end content which digital content providers are unable to fulfill. Secondly, the BitTorrent ecosystem is troubled with censorship attacks, slow and unreliable download speeds on the part of public torrent sites, and the lack of a protocol level streaming functionality. Thirdly, content creators hosting their art on traditional content providers such as Spotify are subject to limited artistic control, delayed payouts, and eroded revenues — byproducts of a distribution system heavily controlled by rent-seeking intermediaries. Lastly, high barriers to entry make the aforementioned system difficult to disrupt allowing the status quo to prevail. vTorrent is addressing all these issues by combining BitTorrent and blockchain technology to enable paid P2P streaming and downloading within a decentralized, user-friendly, private, and secure environment. The Paid Streaming and Downloading feature (PSD) will function as an incentive mechanism setting the stage for a market for tail-end content, and a market for fast downloads and streams. The decentralized architecture will ensure censorship resistance, and will also allow content creators to distribute their art without the limitations of intermediaries. The user-friendly, privacy, and security focused approach will make certain that everyday people can board safely and easily, opening the door for mainstream adoption. Lastly, startups wanting to partake in the quest to disrupt the digital distribution industry will save largely on cost, and gain significant in terms of potential, by building on top of vTorrent’s open-source codebase.
 
+TABLE OF CONTENTS
+_________________________________________________________________________________________________
+
+1     INTRODUCTION 
+       1.1.    Problem 
+       1.2     Solution
+2     DESIGN APPROACH 
+3     FEATURES
+       3.1     Paid Streaming and Downloading (PSD)
+                 3.1.1      BitTorrent 
+                 3.1.2      Blockchain
+                 3.1.3      BOLT Payment Channels
+                 3.1.4      Streaming
+                 3.1.5      Security 
+       3.2     Digital Wallet(s) 
+                 3.2.1      Full Node Wallet 
+                 3.2.2      Thin Wallet
+                 3.2.3      Shared Functionalities
+       3.3     Cryptocurrency Trader 
+       3.4     Browsing and Storage Functionality
+       3.5     Encrypted Chat and Anonymous Social Network
+       3.6     Anonymous Transactions
+       3.7     Decentralized Architecture    
+4     USE CASES
+       4.1      A Tail End Market                                     
+                  4.1.1      The Long Tail Theory
+                  4.1.2      The Tail End 
+                  4.1.3      Limitations of Current Digital Content Providers 
+                  4.1.4      vTorrent’s Solution
+       4.2      A Market for Faster Downloads and Streams
+       4.3      A Free File-Sharing Alternative for Current BitTorrent Users
+       4.4      A Platform for Independent Content Creators
+                  4.4.1      No Service Fee, low costs
+                  4.4.2      Instant and Low Fee Payouts
+                  4.4.3      Low Barriers to Access
+                  4.4.4      Free Price Setting and No Format Requirements
+                  4.4.5      Unique and Global Audience
+                  4.4.6      Unique Fan Interaction
+       4.4      A Platform for Third Party Content Providers
+5     CONCLUSION 
+6     REFERENCES
+
+
+
 1. INTRODUCTION
 _________________________________________________________________________________________________
 
@@ -171,7 +215,7 @@ Still, current providers are far from able to make available the entire long tai
 
 For the sake of clarity, we will label such items as “tail-end” from this point forward. Exactly where the cutoff lies between long-tail content and tail-end content is hard to pinpoint. However, as a rule of thumb, think of a typical tail-end item as being so rare or obscure that you will have trouble finding it anywhere. For example, an old Norwegian documentary about lutefisk, a song never officially released, the weird tv show from your childhood, etc. It is also impossible to measure the exact number of tail-end items in existence. However, taking into account that the Long Tail may be nearly endless, it might be fair to assume that the Tail End amounts to millions of items. Hence, if the Long Tail Theory holds true, which is likely given the numerous successful providers using it to their advantage, the collective demand for tail-end content should be significant despite the presumably low demand per item.
 
-https://user-images.githubusercontent.com/34662634/34178545-ed9f7e82-e507-11e7-8d83-7576b6c411df.png
+!https://user-images.githubusercontent.com/34662634/34178545-ed9f7e82-e507-11e7-8d83-7576b6c411df.png!
 
 This also makes sense anecdotally. While most of us prefer content of somewhat mainstream nature, most of us also have a few preferences straying toward really obscure stuff. For example, someone may generally prefer the shows and movies available in the Netflix catalog, but also have a hunch for old Japanese science fiction movies. Moreover, we all have occasions in which we find ourselves searching for really obscure content that don’t necessarily relate to our general preferences. For instance, I once came across a Youtube commenter describing how he for years had been trying to find a commercial from the 70’s in which an actor from The Flew Over The Cuckoo’s Nest had a guest-role, even though he didn’t have any particular interest in old commercials in general [13].
 
