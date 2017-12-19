@@ -52,6 +52,8 @@ At a glance, vTorrent will likely resemble your regular BitTorrent client. It is
 
 Paid Streaming and Downloading (PSD) is vTorrent’s primary feature — being central to its most disruptive use cases. It will allow for fast, low fee, and anonymous P2P exchange of digital content with a cryptocurrency called VTR. Underpinning PSD is the BitTorrent protocol, a Zerocash PoS blockchain, and BOLT payment channels. The additional features on the above list will serve ancillary purposes with common threads of user friendliness, privacy, and security. These are fundamental values of vTorrent and fall in line with its vision of mainstream adoption. 
 
+!https://user-images.githubusercontent.com/34662634/34178717-7cbec384-e508-11e7-8720-180cb662620e.png!
+
 Currently, BitTorrent and crypto applications are spread across a number of different sites and services. This makes for a slow and cumbersome user experience, as well as demanding a certain level of knowledge about the crypto and BitTorrent domains. The result is high barriers to access and usage incompatible with mainstream adoption. By unifying all relevant applications in one solution, vTorrent aims to lower such barriers to enable everyday people to get onboard. vTorrent’s privacy and security features are intended to protect users against privacy breaches, thefts, and censorship by default. This will ensure that everyday people with limited technical knowledge on said subjects will be able to enjoy a safe ride. 
 
 3 FEATURES
