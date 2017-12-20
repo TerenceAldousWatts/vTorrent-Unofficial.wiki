@@ -235,7 +235,7 @@ In sum, due to either cost constraints, poor incentive mechanisms, or high barri
 
 An obvious solution is to address all the aforementioned limitations in one single service. That is exactly what vTorrent aims to do. With PSD, low seeding costs, and low barriers to access and usage as key features, vTorrent seeks to balance the supply and demand for tail-end content once and for all. Let’s take a closer look at how these features will contribute to achieving this goal. 
 
-* PSD - Incentive Mechanism
+* *PSD - Incentive Mechanism*
 
 Earlier, we saw that lack of incentives is the main cause of the poor selection of tail-end content on public torrent sites. With the PSD feature, vTorrent will give those representing the unfulfilled demand for tail-end content a means to reward seeds to fulfill said demand. With the opportunity of getting paid, seeds will have an incentive to meet this need. In essence, PSD functions as an incentive mechanism facilitating the free market forces to bridge the supply and demand gap of tail-end content.  
 
@@ -243,7 +243,7 @@ The low availability of tail-end content (while private trackers collectively ho
 
 There is a common concern that seeds may set in motion something called a race to zero. A race to zero is a vicious cycle in which seeds buy each other's content with the purpose of reselling said content for a lower price, triggering a race to price levels so low that only a few seeds will be able to stay in the market. While long-tail content closer to the head of the graph may be susceptible to this effect, content further down the Long Tail is less likely to be affected. In particular, tail-end content should be largely insulated due to the low demand per item. Rational seeds are simply not likely to take the risk of buying a tail-end item with the purpose of reselling it for a lower price given the high likelihood that a buyer will not show up in a long time. 
 
-* Low Seeding Cost
+* *Low Seeding Cost*
 
 The ability to set high prices will not be much of an incentive if the costs related to seeding end up shaving off most of the profit margin. Luckily, this will not be the case. The only direct cost imposed on a seed is a low fee (a few cents) for adding to the blockchain the magnet link of the content to be seeded. This fee can be offset with interest revenue if the seed chooses to stake some of his income. There will also be indirect costs derived from the bandwidth required during the seeding process, from the electricity required to keep the computer turned on while seeding, and from the storage required to host content. The relevance of these costs depends on the type of seller in question.
 
@@ -253,11 +253,11 @@ At the opposite extreme, we can imagine someone with a large selection of tail-e
 
 Thus, seeds will have strong incentives to seed tail-end content, regardless of the size of their content selection. 
 
-* Ease of Access and Usage
+* *Ease of Access and Usage*
 
 As demonstrated by the private trackers, however great the selection of tail-end content might be, it will be incapable of fulfilling the corresponding demand in the face of high barriers to access and usage. Obviously, such restrictions will also reduce the number of seeds, limiting the supply side of the market as well. In order to avoid this walled garden problem, vTorrent focuses on keeping the barriers to access and usage as low as possible. In contrast to private trackers, vTorrent will not require an invite for access nor impose any strict rules or ratio requirements for usage. vTorrent users will only need to download the free client to enter the ecosystem, and to obtain VTR with the in-client trader in order to buy or seed content. This convenient approach, in combination with the all-in-one design, and the default privacy and security features, will ensure that both the demand and supply side of the market will be allowed to reach their full potential.
 
-* A Tail-End Market of Unrivaled Selection
+* *A Tail-End Market of Unrivaled Selection*
 
 In sum, the combination of low price competition and high collective demand will allow seeds to set higher prices, low seeding costs will enable anyone with spare tail-end content to become a seed — regardless of the size of their content selection, and ease of access and usage will enable anyone to take part of the market. These factors will set the stage for a Tail-End market of unrivaled selection comprising both streamed and downloadable content. 
 
