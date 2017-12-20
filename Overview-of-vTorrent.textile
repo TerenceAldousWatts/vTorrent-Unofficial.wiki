@@ -325,31 +325,37 @@ vTorrent leverages the BitTorrent protocol and blockchain technology to create a
 6 SOURCES
 _________________________________________________________________________________________________
 
-  [1] https://www.moneycrashers.com/netflix-hulu-amazon-comparison/
-  [2] http://www.imdb.com/stats
-  [3] http://www.funktasy.com/spotify-revenue-streams-work/
-  [4] https://www.prsformusic.com/royalties/royalty-payment-dates
-  [5] http://www.bittorrent.org/beps/bep_0003.html
-  [6] http://www.investopedia.com/terms/b/blockchain.asp
-  [7] http://zerocash-project.org/index
-  [8] https://eprint.iacr.org/2016/701.pdf
-  [9] https://bitcoin.org/en/you-need-to-know
- [10] https://www.theverge.com/2016/11/17/13669832/what-cd-music-torrent-website-shut-down
- [11] https://www.wired.com/2004/10/tail/
- [12] http://www.telegraph.co.uk/technology/2016/03/17/apple-music-vs-spotify-how-do-the-two-
+
+    [1] "https://www.moneycrashers.com/netflix-hulu-amazon-comparison/":https://www.moneycrashers.com/netflix-hulu-amazon-comparison/
+  [2] "http://www.imdb.com/stats":http://www.imdb.com/stats
+  [3] "http://www.funktasy.com/spotify-revenue-streams-work/":http://www.funktasy.com/spotify-revenue-streams-work/
+  [4] "https://www.prsformusic.com/royalties/royalty-payment-dates":https://www.prsformusic.com/royalties/royalty-payment-dates
+  [5] "http://www.bittorrent.org/beps/bep_0003.html":http://www.bittorrent.org/beps/bep_0003.html
+  [6] "http://www.investopedia.com/terms/b/blockchain.asp":http://www.investopedia.com/terms/b/blockchain.asp
+  [7] "http://zerocash-project.org/index":http://zerocash-project.org/index
+  [8] "https://eprint.iacr.org/2016/701.pdf":https://eprint.iacr.org/2016/701.pdf
+  [9] "https://bitcoin.org/en/you-need-to-know":https://bitcoin.org/en/you-need-to-know
+ [10] "https://www.theverge.com/2016/11/17/13669832/what-cd-music-torrent-website-shut-down":https://www.theverge.com/2016/11/17/13669832/what-cd-music-torrent-website-shut-down
+ [11] "https://www.wired.com/2004/10/tail/":https://www.wired.com/2004/10/tail/
+ [12] "http://www.telegraph.co.uk/technology/2016/03/17/apple-music-vs-spotify-how-do-the-two-
+streaming-services-compare/":http://www.telegraph.co.uk/technology/2016/03/17/apple-music-vs-spotify-how-do-the-two-
 streaming-services-compare/
- [13] https://www.youtube.com/watch?v=-pZYU8OGO6Q
- [14] https://techcrunch.com/2013/04/24/netflix-spends-2b-per-year-on-content-primarily-on-
-licensing-movies-and-tv-shows/
-[15] https://www.backblaze.com/blog/hard-drive-cost-per-gigabyte/
-[16] http://drpeering.net/white-papers/Internet-Transit-Pricing-Historical-And-Projected.php
-[17] http://www.bittorrent.com/lang/pt/advertise
-[18] http://www.investopedia.com/articles/personal-finance/121714/hulu-netflix-and-amazon-
+ [13] "https://www.youtube.com/watch?v=-pZYU8OGO6Q":https://www.youtube.com/watch?v=-pZYU8OGO6Q
+ [14] "https://techcrunch.com/2013/04/24/netflix-spends-2b-per-year-on-content-primarily-on-
+licensing-movies-and-tv-shows/":https://techcrunch.com/2013/04/24/netflix-spends-2b-per-year-on-content-primarily-on-
+licensing-movies-and-tv-shows/"
+[15] "https://www.backblaze.com/blog/hard-drive-cost-per-gigabyte/":https://www.backblaze.com/blog/hard-drive-cost-per-gigabyte/
+[16] "http://drpeering.net/white-papers/Internet-Transit-Pricing-Historical-And-Projected.php":http://drpeering.net/white-papers/Internet-Transit-Pricing-Historical-And-Projected.php
+[17] "http://www.bittorrent.com/lang/pt/advertise":http://www.bittorrent.com/lang/pt/advertise
+[18] "http://www.investopedia.com/articles/personal-finance/121714/hulu-netflix-and-amazon-
+instant-video-comparison.asp":http://www.investopedia.com/articles/personal-finance/121714/hulu-netflix-and-amazon-
 instant-video-comparison.asp
-[19] http://www.slate.com/blogs/business_insider/2015/06/16/apple_royalties_apple_music_will_
+[19] "http://www.slate.com/blogs/business_insider/2015/06/16/apple_royalties_apple_music_will_
+pay_more_than_70_percent_of_monthly_fee.html":http://www.slate.com/blogs/business_insider/2015/06/16/apple_royalties_apple_music_will_
 pay_more_than_70_percent_of_monthly_fee.html
-[20] https://torrentfreak.com/bittorrent-users-are-avid-eclectic-content-buyers-survey-finds-
-141121/ 
-[19] https://torrentfreak.com/file-sharers-buy-30-more-music-than-non-p2p-peers-121015/
+[20] "https://torrentfreak.com/bittorrent-users-are-avid-eclectic-content-buyers-survey-finds-
+141121/":https://torrentfreak.com/bittorrent-users-are-avid-eclectic-content-buyers-survey-finds-
+141121/
+[19] "https://torrentfreak.com/file-sharers-buy-30-more-music-than-non-p2p-peers-121015/":https://torrentfreak.com/file-sharers-buy-30-more-music-than-non-p2p-peers-121015/
 
 
