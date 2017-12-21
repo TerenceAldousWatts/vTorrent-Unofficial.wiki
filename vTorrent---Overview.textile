@@ -1,7 +1,7 @@
 <br/>
 *vTorrent: A Decentralized BitTorrent Client with Paid Streaming and Downloading*
 <br/>
-Author: Aldous Terence Watts
+Author: Terence Aldous Watts
 vtorrent_unofficial@mail.com
 "www.vtorrent.org":http://www.vtorrent.org
 December 18, 2017
