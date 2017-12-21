@@ -54,7 +54,7 @@ ________________________________________________________________________________
 * "*5     CONCLUSION*":#5
 * "*6     REFERENCES*":#6
 <br/>
-<br/>
+
 h4(#1). 1 INTRODUCTION
 _________________________________________________________________________________________________
 
@@ -82,7 +82,7 @@ The decentralized architecture will yield benefits to content creators as well. 
 
 While vTorrent has the potential to revolutionize the entire distribution industry alone, it will invite third-party distribution services to partake in the quest by making its code-base open source. Third-parties building on top of vTorrent will save largely on cost, and gain significant in terms of potential — giving them the leverage necessary for disruption. As a result, vTorrent might become a catalyst for a paradigm shift in which the balance of power gets tilted away from the middlemen and back into the hands of the content creators and the consumers.  
 <br/>
-<br/>
+
 h4(#2). 2 DESIGN APPROACH
 _________________________________________________________________________________________________
 
@@ -102,7 +102,7 @@ Paid Streaming and Downloading (PSD) is vTorrent’s primary feature — being c
 
 Currently, BitTorrent and crypto applications are spread across a number of different sites and services. This makes for a slow and cumbersome user experience, as well as demanding a certain level of knowledge about the crypto and BitTorrent domains. The result is high barriers to access and usage incompatible with mainstream adoption. By unifying all relevant applications in one solution, vTorrent aims to lower such barriers to enable everyday people to get onboard. vTorrent’s privacy and security features are intended to protect users against privacy breaches, thefts, and censorship by default. This will ensure that everyday people with limited technical knowledge on said subjects will be able to enjoy a safe ride. 
 <br/>
-<br/>
+
 h4(#3). 3 FEATURES
 _________________________________________________________________________________________________
 
@@ -189,7 +189,7 @@ In November 2016 the hugely popular private music tracker What.CD got shut down 
 
 When fully developed, vTorrent will not quite fit the category of a torrent site, nor a private tracker. However, it will indeed include all the same features which make the aforementioned services targets of censorship. What will differentiate vTorrent though, is that its architecture will be fully decentralized. This will effectively remove any central point of failure — making censorship extremely hard. Simply said, there won’t be any site to block or server to crack. Transactions and magnet links will get stored in the immutable blockchain — backed up by computers all over the world, the private chat and the Riot app will run on decentralized networks as well, while the integration of distributed hash tables will remove the need for a centralized tracker.
 <br/>
-<br/>
+
 h4(#4). *4 USE CASES*
 _________________________________________________________________________________________________
 
@@ -321,13 +321,13 @@ vTorrent’s combination of being open source and decentralized makes it an idea
 
 Initially, most services built on top of vTorrent will likely include some centralized components since these generally pose less challenges with respect to development. However, given the numerous benefits of decentralization we may witness a race towards fully decentralized services. We can imagine services where activities such as content curation and content discovery are outsourced to users through clever incentive-mechanisms powered by blockchain technology. 
 <br/>
-<br/>
+
 h4(#5). 5 CONCLUSION — A BRAVE NEW ECONOMY    
 _________________________________________________________________________________________________
 
 vTorrent leverages the BitTorrent protocol and blockchain technology to create a decentralized BitTorrent client which will enable paid P2P streaming and downloading within a user friendly, anonymous, and secure environment. This removes the limitations of intermediaries and authorities, as well as lowering the barriers to access and usage — setting the stage for a brave new economy of digital commerce in which hundreds of millions of content creators, fans, seeds, and consumers all over the world will be free to participate. 
 <br/>
-<br/>
+
 h4(#6). 6 SOURCES
 _________________________________________________________________________________________________
 
